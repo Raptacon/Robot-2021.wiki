@@ -15,3 +15,20 @@ Evan: Learn python.
 Caiden: Help Evan and Leif.
 
 Zach: Not here.
+
+
+2/3:
+
+Nathan: Mostly not here.
+
+Chris: Help, has to leave around 7.
+
+Jack: Testing navx.
+
+Leif: Fix "broken" robot code.
+
+Evan: Learn python.
+
+Caiden: Check out mac PR for 2021 repo. Help out.
+
+Zach: Not here

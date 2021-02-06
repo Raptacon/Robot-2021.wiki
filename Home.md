@@ -32,3 +32,19 @@ Evan: Learn python.
 Caiden: Check out mac PR for 2021 repo. Help out.
 
 Zach: Not here
+
+2/6:
+
+Nathan: Not here.
+
+Chris: Fix things, help.
+
+Jack: Get 2021 code on drive station, work on NavX.
+
+Leif: Encoders check.
+
+Evan: Practice python.
+
+Caiden: Help Leif and LiDARS.
+
+Zach: Not here.

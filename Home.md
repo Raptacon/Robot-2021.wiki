@@ -48,3 +48,19 @@ Evan: Practice python.
 Caiden: Help Leif and LiDARS.
 
 Zach: Not here.
+
+2/13:
+
+Nathan: Putting yaml in repo to fix 2021 env
+
+Chris: Pyyaml fixing and makefile
+
+Jack: Blocked by pyyaml - waiting on Navx
+
+Leif: Blocked by Pyyaml - meantime learning python - test encoders
+
+Evan: Learn python
+
+Caiden: Pyyaml and managerial things.
+
+Zach: Not here.

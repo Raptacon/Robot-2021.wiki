@@ -64,3 +64,13 @@ Evan: Learn python
 Caiden: Pyyaml and managerial things.
 
 Zach: Not here.
+
+2/20:
+
+Chris: Available to help
+
+Jack: NavX sensing
+
+Leif: Shadow Caiden
+
+Caiden: Lidars (Autonomous pathfinding)

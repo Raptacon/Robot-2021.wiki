@@ -74,3 +74,17 @@ Jack: NavX sensing
 Leif: Shadow Caiden
 
 Caiden: Lidars (Autonomous pathfinding)
+
+2/24:
+
+Chris: Installing image on Raspberry Pi (WPILib pi)
+
+Nathan: Searching for crimpers
+
+Jack: NavX - turn to angle
+
+Leif: Get Pi running
+
+Evan: Learn Python
+
+Caiden: Get Pi running, check Evan
